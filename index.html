@@ -7,7 +7,7 @@
   <meta name="theme-color" content="#f4f4ef" media="(prefers-color-scheme: light)" />
   <meta name="theme-color" content="#10171b" media="(prefers-color-scheme: dark)" />
   <link rel="icon" href="data:," />
-  <title>Notes of a Mediocre Engineer</title>
+  <title>Catatan Engineer Medioker</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Source+Sans+3:wght@700;900&display=swap" rel="stylesheet" />
@@ -140,7 +140,7 @@
     .feature-card {
       position: relative;
       width: 100%;
-      aspect-ratio: 4 / 5;
+      aspect-ratio: 3 / 4;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
@@ -150,44 +150,8 @@
       background-color: var(--surface);
       box-shadow: var(--shadow);
     }
-    .feature-card::before {
-      content: "";
-      position: absolute;
-      z-index: 1;
-      width: 46%;
-      aspect-ratio: 1;
-      right: -10%;
-      top: 15%;
-      border: 18px solid var(--yellow);
-      border-radius: 50%;
-    }
     .feature-photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-    .feature-card::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(180deg, rgba(16,23,27,0) 35%, rgba(16,23,27,.45) 70%, rgba(16,23,27,.85) 100%);
-    }
     .cover-credit { margin: 12px 0 0; font-size: .78rem; color: var(--muted); }
-    .feature-card-kicker, .feature-card-title { position: relative; z-index: 1; }
-    .feature-card-kicker {
-      align-self: flex-start;
-      padding: 6px 9px;
-      background: var(--ink);
-      color: var(--paper);
-      font-size: .78rem;
-      font-weight: 700;
-      letter-spacing: .04em;
-    }
-    .feature-card-title {
-      max-width: 8ch;
-      font-family: "Source Sans 3", sans-serif;
-      font-size: clamp(3.5rem, 7vw, 6rem);
-      font-weight: 900;
-      line-height: .82;
-      letter-spacing: -.06em;
-      color: #fff;
-    }
     .figure-note {
       position: absolute;
       right: 6px;
@@ -409,8 +373,8 @@
       <div class="wrap hero-grid">
         <div>
           <div class="stamp">Chem Eng Notes, Carousel Archive</div>
-          <h1>Notes of a <span class="mark">Mediocre</span> Engineer</h1>
-          <p class="dek">Find the topic you need, then open the matching carousel right on Instagram.</p>
+          <h1>Catatan Engineer <span class="mark">Medioker</span></h1>
+          <p class="dek">Temukan topik tulisan Instagram @che_magz di sini….</p>
           <div class="hero-actions">
             <a class="button" href="#artikel">Browse carousels <span aria-hidden="true">↓</span></a>
             <button class="button secondary" type="button" data-goto-calc>Kalkulator Tekim <span aria-hidden="true">→</span></button>
@@ -419,12 +383,10 @@
         </div>
         <div class="feature-visual" aria-label="Che Magz carousel archive">
           <div class="feature-card" aria-hidden="true">
-            <img class="feature-photo" src="assets/cover-pabrik.jpg" alt="Menara kilang minyak" />
-            <span class="feature-card-kicker">CAROUSEL ARCHIVE</span>
-            <span class="feature-card-title">255+ notes</span>
+            <img class="feature-photo" src="assets/cover-chemverse.png" alt="Cover buku Into the Chem-Verse" />
           </div>
           <span class="figure-note">READ ON INSTAGRAM · ↗</span>
-          <p class="cover-credit">Foto cover: Dheeraj Singh · Pexels</p>
+          <p class="cover-credit">Cover: Into the Chem-Verse · @che_magz</p>
         </div>
       </div>
     </section>
@@ -440,7 +402,7 @@
       <div class="wrap">
         <div class="index-top">
           <div>
-            <h2 class="section-title">Carousel archive</h2>
+            <h2 class="section-title">Cari Arsip</h2>
             <p class="section-copy">Cari topik di seluruh arsip atau pilih kategorinya. Setiap kartu langsung menuju postingan Instagram aslinya.</p>
           </div>
           <div class="search-tools">
